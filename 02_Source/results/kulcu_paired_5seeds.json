@@ -1,0 +1,226 @@
+{
+ "meat": {
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "per_seed": [
+   {
+    "seed": 0,
+    "FreshCheck": 0.9470432480141218,
+    "Kulcu": 0.8896734333627537,
+    "FreshCheck_f1": 0.9508897107445694,
+    "Kulcu_f1": 0.8963356221837308,
+    "FreshCheck_errors": 120,
+    "Kulcu_errors": 250,
+    "FreshCheck_saf": 0,
+    "Kulcu_saf": 0
+   },
+   {
+    "seed": 1,
+    "FreshCheck": 0.9571932921447485,
+    "Kulcu": 0.9196822594880847,
+    "FreshCheck_f1": 0.9602925208664052,
+    "Kulcu_f1": 0.9232370488124335,
+    "FreshCheck_errors": 97,
+    "Kulcu_errors": 182,
+    "FreshCheck_saf": 0,
+    "Kulcu_saf": 0
+   },
+   {
+    "seed": 2,
+    "FreshCheck": 0.9443954104148279,
+    "Kulcu": 0.9015887025595763,
+    "FreshCheck_f1": 0.9483992657403654,
+    "Kulcu_f1": 0.9088074923302928,
+    "FreshCheck_errors": 126,
+    "Kulcu_errors": 223,
+    "FreshCheck_saf": 0,
+    "Kulcu_saf": 0
+   },
+   {
+    "seed": 3,
+    "FreshCheck": 0.9585172109443955,
+    "Kulcu": 0.9324801412180053,
+    "FreshCheck_f1": 0.9617443513012046,
+    "Kulcu_f1": 0.9367834248125471,
+    "FreshCheck_errors": 94,
+    "Kulcu_errors": 153,
+    "FreshCheck_saf": 0,
+    "Kulcu_saf": 0
+   },
+   {
+    "seed": 4,
+    "FreshCheck": 0.9505736981465137,
+    "Kulcu": 0.9011473962930273,
+    "FreshCheck_f1": 0.9543710311227956,
+    "Kulcu_f1": 0.9073217955638831,
+    "FreshCheck_errors": 112,
+    "Kulcu_errors": 224,
+    "FreshCheck_saf": 0,
+    "Kulcu_saf": 0
+   }
+  ],
+  "FreshCheck_acc": [
+   0.9515445719329214,
+   0.005528847224489279
+  ],
+  "Kulcu_acc": [
+   0.9089143865842896,
+   0.015201960030315886
+  ],
+  "FreshCheck_f1": [
+   0.9551393759550681,
+   0.0051818856739463655
+  ],
+  "Kulcu_f1": [
+   0.9144970767405776,
+   0.014048223265228903
+  ],
+  "FreshCheck_saf": [
+   0.0,
+   0.0
+  ],
+  "Kulcu_saf": [
+   0.0,
+   0.0
+  ],
+  "FreshCheck_errors": [
+   109.8,
+   12.52836781069266
+  ],
+  "Kulcu_errors": [
+   206.4,
+   34.44764142869581
+  ],
+  "FreshCheck_ci95": [
+   0.9238979067178992,
+   0.9766252593308543
+  ],
+  "Kulcu_ci95": [
+   0.8707900364254597,
+   0.9434014875886383
+  ],
+  "diff": 0.04263018534863172,
+  "diff_ci95": [
+   0.020712283359657798,
+   0.06627800080699968
+  ],
+  "seeds_FreshCheck_better": 5
+ },
+ "poultry": {
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "per_seed": [
+   {
+    "seed": 0,
+    "FreshCheck": 0.9823076923076923,
+    "Kulcu": 0.9746153846153847,
+    "FreshCheck_f1": 0.982307681838865,
+    "Kulcu_f1": 0.9746146485904029,
+    "FreshCheck_errors": 23,
+    "Kulcu_errors": 33,
+    "FreshCheck_saf": 12,
+    "Kulcu_saf": 20
+   },
+   {
+    "seed": 1,
+    "FreshCheck": 0.9838461538461538,
+    "Kulcu": 0.9653846153846154,
+    "FreshCheck_f1": 0.9838460678192961,
+    "Kulcu_f1": 0.9653841033151378,
+    "FreshCheck_errors": 21,
+    "Kulcu_errors": 45,
+    "FreshCheck_saf": 12,
+    "Kulcu_saf": 25
+   },
+   {
+    "seed": 2,
+    "FreshCheck": 0.9846153846153847,
+    "Kulcu": 0.9669230769230769,
+    "FreshCheck_f1": 0.9846152389608422,
+    "Kulcu_f1": 0.9669174196060746,
+    "FreshCheck_errors": 20,
+    "Kulcu_errors": 43,
+    "FreshCheck_saf": 12,
+    "Kulcu_saf": 30
+   },
+   {
+    "seed": 3,
+    "FreshCheck": 0.9846153846153847,
+    "Kulcu": 0.9715384615384616,
+    "FreshCheck_f1": 0.9846153482020076,
+    "Kulcu_f1": 0.9715384446973045,
+    "FreshCheck_errors": 20,
+    "Kulcu_errors": 37,
+    "FreshCheck_saf": 11,
+    "Kulcu_saf": 18
+   },
+   {
+    "seed": 4,
+    "FreshCheck": 0.9838461538461538,
+    "Kulcu": 0.9669230769230769,
+    "FreshCheck_f1": 0.9838461442876594,
+    "Kulcu_f1": 0.9669229007728444,
+    "FreshCheck_errors": 21,
+    "Kulcu_errors": 43,
+    "FreshCheck_saf": 10,
+    "Kulcu_saf": 23
+   }
+  ],
+  "FreshCheck_acc": [
+   0.9838461538461537,
+   0.0008426500884694996
+  ],
+  "Kulcu_acc": [
+   0.9690769230769231,
+   0.003453837587791357
+  ],
+  "FreshCheck_f1": [
+   0.983846096221734,
+   0.0008426206713359335
+  ],
+  "Kulcu_f1": [
+   0.9690755033963528,
+   0.0034544367874631467
+  ],
+  "FreshCheck_saf": [
+   11.4,
+   0.8
+  ],
+  "Kulcu_saf": [
+   23.2,
+   4.166533331199932
+  ],
+  "FreshCheck_errors": [
+   21.0,
+   1.0954451150103321
+  ],
+  "Kulcu_errors": [
+   40.2,
+   4.48998886412873
+  ],
+  "FreshCheck_ci95": [
+   0.9716875860932469,
+   0.9922840545295151
+  ],
+  "Kulcu_ci95": [
+   0.9521164500503366,
+   0.9816694307630945
+  ],
+  "diff": 0.014769230769230646,
+  "diff_ci95": [
+   0.007954545454545544,
+   0.022497630704674573
+  ],
+  "seeds_FreshCheck_better": 5
+ }
+}
